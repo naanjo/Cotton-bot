@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">coten 에이전트</string>
+    <string name="auth_title">coten 에이전트</string>
+    <string name="auth_subtitle">충전기 거치형 눈 모양 AI 비서\nGoogle 계정으로 로그인해 시작하세요.</string>
+    <string name="auth_google_button">Google 계정으로 로그인</string>
+    <string name="auth_loading">로그인 중...</string>
+    <string name="auth_cancelled">로그인이 취소되었습니다. 다시 시도해 주세요.</string>
+    <string name="portrait_rotate_message">가로로 돌려주세요</string>
+    <string name="onboarding_title">비서 초기 설정</string>
+    <string name="onboarding_start">시작하기</string>
+    <string name="settings_title">비서 설정</string>
+    <string name="timer_channel_name">타이머 및 알람</string>
+    <string name="timer_channel_desc">동작 중인 타이머 및 종료 알림</string>
+</resources>

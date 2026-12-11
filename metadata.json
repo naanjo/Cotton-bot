@@ -1,0 +1,6 @@
+{
+  "name": "coten 에이전트",
+  "description": "충전기 거치형 눈 모양 AI 비서 안드로이드 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
